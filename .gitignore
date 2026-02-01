@@ -1,0 +1,6 @@
+# Heavy folders (Python Environment)
+env/
+.ipynb_checkpoints/
+
+# Data files (Github is for code, not data)
+heart.csv
